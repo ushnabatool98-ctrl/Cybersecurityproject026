@@ -2,7 +2,7 @@
 
 ## 1. Project Description
 
-The Security Log Analyzer is a Python-based cybersecurity project that analyzes security log files and identifies suspicious activities using predefined detection rules.
+The Security Log Analyzer is a Python-based cybersecurity project that analyzes security log files and identifies potentially suspicious activities using predefined detection rules.
 
 The system reads log data from a CSV file, checks for possible security threats, generates alerts, and saves the results in another CSV file.
 
@@ -16,21 +16,21 @@ The system reads log data from a CSV file, checks for possible security threats,
 
 ## 3. Technologies Used
 
-- Python
-- CSV
-- Python Counter
-- Pathlib
-- OS Module
-- Visual Studio Code
+- **Python:** Main programming language.
+- **CSV:** Reads log files and stores generated alerts.
+- **Counter:** Counts login attempts and IP activity.
+- **Pathlib:** Manages project file paths.
+- **OS Module:** Creates directories for storing results.
+- **Visual Studio Code:** Development environment.
 
 ## 4. Detection Rules
 
 The system uses four detection rules:
 
-1. Multiple Failed Login Attempts
-2. Successful Login After Repeated Failures
-3. Unauthorized Access Attempt
-4. Unusual Activity Volume
+1. **Multiple Failed Login Attempts:** Detects three or more failed login attempts from the same username and IP address.
+2. **Successful Login After Repeated Failures:** Detects a successful login after three or more failed attempts.
+3. **Unauthorized Access Attempt:** Detects access events with a denied status.
+4. **Unusual Activity Volume:** Detects five or more events from the same IP address.
 
 ## 5. Project Structure
 
@@ -59,8 +59,6 @@ Security-Log-Analyzer/
 │
 ├── screenshots/
 │
-├── docs/
-│
 ├── .gitignore
 ├── README.md
 └── requirements.txt
@@ -70,7 +68,7 @@ Security-Log-Analyzer/
 
 ### Step 1: Install Python
 
-Make sure Python is installed on your computer.
+Make sure Python 3.14 or a compatible version is installed.
 
 ### Step 2: Open the Project
 
@@ -86,7 +84,7 @@ py -3.14 src/main.py
 
 ### Step 4: View the Results
 
-After execution, generated security alerts are saved in:
+Generated security alerts are saved in:
 
 ```text
 results/alerts.csv
@@ -108,15 +106,15 @@ py -3.14 tests/test_detection.py
 
 ## 8. Sample Data
 
-The project uses synthetic CSV security logs for testing. The sample data contains login events and access events with usernames, IP addresses, timestamps, and statuses.
+The project uses synthetic CSV security logs for testing. The sample data contains login and access events with usernames, IP addresses, timestamps, and statuses.
 
 ## 9. Limitations
 
 - Uses predefined detection rules.
 - Does not use machine learning.
 - Does not monitor logs in real time.
-- Unusual activity is detected using a basic event-count threshold.
-- Alerts require human review.
+- Detects unusual activity using a basic event-count threshold.
+- Generated alerts require human review.
 
 ## 10. Future Improvements
 
